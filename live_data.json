@@ -2,17 +2,17 @@
     {
         "id": 1,
         "type": "Direct",
-        "departureTime": "13:25",
-        "arrivalTime": "13:45",
-        "totalDuration": "20 min",
+        "departureTime": "21:25",
+        "arrivalTime": "21:43",
+        "totalDuration": "18 min",
         "status": "On Time",
-        "live_updated_at": "13:21:55",
+        "live_updated_at": "21:21:06",
         "legs": [
             {
                 "origin": "Streatham Common",
                 "destination": "Imperial Wharf",
-                "departure": "13:25",
-                "arrival": "13:45",
+                "departure": "21:25",
+                "arrival": "21:43",
                 "departurePlatform": "TBC",
                 "operator": "Southern",
                 "status": "On Time"
@@ -22,17 +22,17 @@
     {
         "id": 2,
         "type": "One Change",
-        "departureTime": "13:50",
-        "arrivalTime": "14:23",
+        "departureTime": "21:50",
+        "arrivalTime": "22:23",
         "totalDuration": "33 min",
         "status": "On Time",
-        "live_updated_at": "13:21:55",
+        "live_updated_at": "21:21:06",
         "legs": [
             {
                 "origin": "Streatham Common",
                 "destination": "Clapham Junction Rail Station",
-                "departure": "13:50",
-                "arrival": "14:01",
+                "departure": "21:50",
+                "arrival": "22:01",
                 "arrivalPlatform_ClaphamJunction": "TBC",
                 "operator": "Southern",
                 "status": "On Time"
@@ -45,8 +45,8 @@
             {
                 "origin": "Clapham Junction Rail Station",
                 "destination": "Imperial Wharf",
-                "departure": "14:19",
-                "arrival": "14:23",
+                "departure": "22:19",
+                "arrival": "22:23",
                 "departurePlatform_ClaphamJunction": "TBC",
                 "operator": "Mildmay",
                 "status": "On Time"
@@ -56,17 +56,17 @@
     {
         "id": 3,
         "type": "Direct",
-        "departureTime": "14:25",
-        "arrivalTime": "14:44",
-        "totalDuration": "19 min",
+        "departureTime": "22:25",
+        "arrivalTime": "22:43",
+        "totalDuration": "18 min",
         "status": "On Time",
-        "live_updated_at": "13:21:55",
+        "live_updated_at": "21:21:06",
         "legs": [
             {
                 "origin": "Streatham Common",
                 "destination": "Imperial Wharf",
-                "departure": "14:25",
-                "arrival": "14:44",
+                "departure": "22:25",
+                "arrival": "22:43",
                 "departurePlatform": "TBC",
                 "operator": "Southern",
                 "status": "On Time"
