@@ -2,17 +2,17 @@
     {
         "id": 1,
         "type": "One Change",
-        "departureTime": "11:20",
-        "arrivalTime": "11:48",
-        "totalDuration": "28 min",
+        "departureTime": "16:21",
+        "arrivalTime": "16:48",
+        "totalDuration": "27 min",
         "status": "On Time",
-        "live_updated_at": "11:11:25",
+        "live_updated_at": "16:08:26",
         "legs": [
             {
                 "origin": "Streatham Common",
                 "destination": "Clapham Junction Rail Station",
-                "departure": "11:20",
-                "arrival": "11:31",
+                "departure": "16:21",
+                "arrival": "16:31",
                 "arrivalPlatform_ClaphamJunction": "TBC",
                 "operator": "Southern",
                 "status": "On Time"
@@ -25,8 +25,8 @@
             {
                 "origin": "Clapham Junction Rail Station",
                 "destination": "Imperial Wharf",
-                "departure": "11:44",
-                "arrival": "11:48",
+                "departure": "16:44",
+                "arrival": "16:48",
                 "departurePlatform_ClaphamJunction": "TBC",
                 "operator": "Mildmay",
                 "status": "On Time"
@@ -36,17 +36,17 @@
     {
         "id": 2,
         "type": "One Change",
-        "departureTime": "11:50",
-        "arrivalTime": "12:18",
-        "totalDuration": "28 min",
+        "departureTime": "16:51",
+        "arrivalTime": "17:18",
+        "totalDuration": "27 min",
         "status": "On Time",
-        "live_updated_at": "11:11:25",
+        "live_updated_at": "16:08:26",
         "legs": [
             {
                 "origin": "Streatham Common",
                 "destination": "Clapham Junction Rail Station",
-                "departure": "11:50",
-                "arrival": "12:01",
+                "departure": "16:51",
+                "arrival": "17:01",
                 "arrivalPlatform_ClaphamJunction": "TBC",
                 "operator": "Southern",
                 "status": "On Time"
@@ -59,8 +59,8 @@
             {
                 "origin": "Clapham Junction Rail Station",
                 "destination": "Imperial Wharf",
-                "departure": "12:14",
-                "arrival": "12:18",
+                "departure": "17:14",
+                "arrival": "17:18",
                 "departurePlatform_ClaphamJunction": "TBC",
                 "operator": "Mildmay",
                 "status": "On Time"
@@ -70,17 +70,17 @@
     {
         "id": 3,
         "type": "One Change",
-        "departureTime": "12:20",
-        "arrivalTime": "12:48",
-        "totalDuration": "28 min",
+        "departureTime": "17:21",
+        "arrivalTime": "17:48",
+        "totalDuration": "27 min",
         "status": "On Time",
-        "live_updated_at": "11:11:25",
+        "live_updated_at": "16:08:26",
         "legs": [
             {
                 "origin": "Streatham Common",
                 "destination": "Clapham Junction Rail Station",
-                "departure": "12:20",
-                "arrival": "12:31",
+                "departure": "17:21",
+                "arrival": "17:31",
                 "arrivalPlatform_ClaphamJunction": "TBC",
                 "operator": "Southern",
                 "status": "On Time"
@@ -93,8 +93,8 @@
             {
                 "origin": "Clapham Junction Rail Station",
                 "destination": "Imperial Wharf",
-                "departure": "12:44",
-                "arrival": "12:48",
+                "departure": "17:44",
+                "arrival": "17:48",
                 "departurePlatform_ClaphamJunction": "TBC",
                 "operator": "Mildmay",
                 "status": "On Time"
